@@ -97,6 +97,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "anomaly-detection"
+version = "0.21.0-pre.2"
+dependencies = [
+ "burn",
+ "log",
+ "rgb",
+ "serde",
+ "textplots",
+]
+
+[[package]]
 name = "anstream"
 version = "0.6.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"

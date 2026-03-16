@@ -339,3 +339,4 @@ Configuration is done via `Interpolate1dConfig` / `Interpolate2dConfig` with the
 | `MseLoss`                | `nn.MSELoss`             |
 | `PoissonNllLoss`         | `nn.PoissonNLLLoss`      |
 | `SmoothL1Loss`           | `nn.SmoothL1Loss`        |
+| `PinballLoss`            | _No direct equivalent_   |
